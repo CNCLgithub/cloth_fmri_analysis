@@ -44,6 +44,8 @@ bash get_data.sh
   
 - [`foundation_models`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/cloth_fmri/analysis/foundation_models): A video regression pipeline using frozen VideoMAE, ViViT, or V-JEPA2 backbones with regression head.
 
+-  [`foundation_models`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/cloth_fmri/analysis/mr_based_gaze_decoding): MR-based gaze decoding.
+
 
 ### Plotting / Visualization
 
@@ -63,3 +65,7 @@ bash get_data.sh
 - [`plot_svm_video_models_all_layers.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/plot_svm_video_models_all_layers.ipynb): Generate figures for layer-wise analysis of video models in Supplementary Fig. 11.
 
 - [`plot_rdm_video_models_all_layers.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/plot_rdm_video_models_all_layers.ipynb): Generate figures for layer-wise analysis of video models in Supplementary Fig. 11.
+  
+- [`supp_fig_14_supervised.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/supp_fig_14_supervised.ipynb): Generate plots for Supplementary Fig. 14 showing MRI-based gaze decoding with DeepMReye 1.0.
+
+- [`supp_fig_15_unsupervised.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/supp_fig_15_unsupervised.ipynb): Generate plots for Supplementary Fig. 15 showing MRI-based gaze decoding with DeepMReye 2.0.
