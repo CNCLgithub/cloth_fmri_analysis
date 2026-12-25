@@ -66,6 +66,8 @@ bash get_data.sh
 
 - [`plot_rdm_video_models_all_layers.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/plot_rdm_video_models_all_layers.ipynb): Generate figures for layer-wise analysis of video models in Supplementary Fig. 11.
   
+- [`supp_fig_13_similarity-judgement.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/supp_fig_13_similarity-judgement.ipynb): Generate plots for Supplementary Fig. 13 showing results for preregistered similarity judgments of cloth videos used in the fMRI study.
+  
 - [`supp_fig_14_supervised.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/supp_fig_14_supervised.ipynb): Generate plots for Supplementary Fig. 14 showing MRI-based gaze decoding with DeepMReye 1.0.
 
 - [`supp_fig_15_unsupervised.ipynb`](https://github.com/CNCLgithub/cloth_fmri_analysis/blob/main/notebooks/supp_fig_15_unsupervised.ipynb): Generate plots for Supplementary Fig. 15 showing MRI-based gaze decoding with DeepMReye 2.0.
